@@ -1,1 +1,1 @@
-Proyecto enfocado en gestón de parqueo de Campus Unicersitario
+Proyecto enfocado en gestón de parqueo de Campus Universitario
